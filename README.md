@@ -10,7 +10,7 @@ Hi, I'm Ahmed Yassine, a student at the Faculté des Sciences de Meknès, in Mor
 - 🔭 Latest project: [detecting deepfakes from the face and the voice](https://github.com/iMegaRocky/deepfake-audio-visuel)
 - 🌱 Learning: deep learning
 - 💬 Ask me about: Python, SQL, NoSQL
-- 📊 Find me on [Kaggle](https://www.kaggle.com/ahmedyassinemetkoul)
+- 📊 Find me on [Kaggle](https://www.kaggle.com/ahmedyassinemetkoul) and [LinkedIn](https://www.linkedin.com/in/ahmed-yassine-metkoul-a65594231)
 
 ## Projects
 
@@ -32,6 +32,6 @@ Hi, I'm Ahmed Yassine, a student at the Faculté des Sciences de Meknès, in Mor
 ## Languages and tools
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,kafka,cassandra,postgres,mongodb,fastapi,spring,react,flutter,unity,docker&perline=14&theme=dark">
-  <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,kafka,cassandra,postgres,mongodb,fastapi,spring,react,flutter,unity,docker&perline=14&theme=light" alt="Python, TensorFlow, PyTorch, scikit-learn, Kafka, Cassandra, PostgreSQL, MongoDB, FastAPI, Spring, React, Flutter, Unity, Docker">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ctensorflow%2Cpytorch%2Csklearn%2Ckafka%2Ccassandra%2Cpostgres%2Cmongodb%2Cfastapi%2Cspring%2Creact%2Cflutter%2Cunity%2Cdocker&amp;perline=14&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=py%2Ctensorflow%2Cpytorch%2Csklearn%2Ckafka%2Ccassandra%2Cpostgres%2Cmongodb%2Cfastapi%2Cspring%2Creact%2Cflutter%2Cunity%2Cdocker&amp;perline=14&amp;theme=light" alt="Python, TensorFlow, PyTorch, scikit-learn, Kafka, Cassandra, PostgreSQL, MongoDB, FastAPI, Spring, React, Flutter, Unity, Docker">
 </picture>
