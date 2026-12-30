@@ -1,29 +1,37 @@
-<h1 align="center">Hi 👋, I'm Ahmed Yassine Metkoul</h1>
-<h3 align="center">Enthusiastic AI aficionado on a quest for knowledge</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="relief-dark.svg">
+  <img src="relief-light.svg" width="100%" alt="Ahmed Yassine Metkoul. Deep learning, data pipelines and a bit of VR. My GitHub contributions of the last year drawn as a relief.">
+</picture>
 
-<img alt="Night Coding" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width=100% height="300px" align="center"/>
+## About me
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ahmedymdev&label=Profile%20views&color=0e75b6&style=flat" alt="ahmedymdev" /> </p>
+Hi, I'm Ahmed Yassine, a student at the Faculté des Sciences de Meknès, in Morocco. I train models, then I build the application around them so people can try them.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ahmedymdev" alt="ahmedymdev" /></a> </p>
+- 🔭 Latest project: [detecting deepfakes from the face and the voice](https://github.com/iMegaRocky/deepfake-audio-visuel)
+- 🌱 Learning: deep learning
+- 💬 Ask me about: Python, SQL, NoSQL
+- 📊 Find me on [Kaggle](https://www.kaggle.com/ahmedyassinemetkoul)
 
-- 🌱 I’m currently learning **deep learning**
+## Projects
 
-- 💬 Ask me about **Python , SQl , NoSQL**
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/iMegaRocky/deepfake-audio-visuel"><b>Audio-visual deepfake detection</b></a><br>One network looks at the face, another listens to the voice. 96.5% correct on FakeAVCeleb, much weaker on videos from other sources, and the README shows both. With Manal Nafea.<br><sub>Keras · FastAPI · React</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/iMegaRocky/continental-collision-vr"><b>Continental Collision VR</b></a><br>Push two continents together on Meta Quest 3 and watch a mountain rise. The landscape uses real elevation data from the Everest area.<br><sub>Unity · C#</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/iMegaRocky/citibike-bigdata-pipeline"><b>BikeFlow NYC</b></a><br>Citi Bike stations on a live map, from the public API to the browser. Team project.<br><sub>Kafka · Spark · Cassandra · HDFS · FastAPI</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/iMegaRocky/eHCAN_Fake_News_Project"><b>Fake news detection</b></a><br>A hierarchical attention network that reads an article word by word, then sentence by sentence. Team project.<br><sub>PyTorch · GloVe</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/iMegaRocky/CNN-Explainer-Avec-Demo"><b>CNN Explainer</b></a><br>Go through convolution, activation and pooling one step at a time, then draw a digit and let the network guess it.<br><sub>React · TensorFlow.js</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/iMegaRocky/Syst-me-Web-Intelligent-de-D-tection-de-Clics-Suspects"><b>Click fraud detection</b></a><br>Three ways to find suspicious clicks, compared on the same data. Team project.<br><sub>Isolation Forest · DBSCAN · XGBoost</sub></td>
+  </tr>
+</table>
 
-- 📫 How to reach me **metkoul@gmail.com**
+## Languages and tools
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ahmed yassine metkoul" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ahmed yassine metkoul" height="30" width="40" /></a>
-<a href="https://kaggle.com/ahmedyassinemetkoul" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="ahmedyassinemetkoul" height="30" width="40" /></a>
-<a href="https://fb.com/ahmed yassine" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ahmed yassine" height="30" width="40" /></a>
-</p>
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://hive.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" alt="hive" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ahmedymdev&show_icons=true&locale=en&layout=compact" alt="ahmedymdev" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ahmedymdev&show_icons=true&locale=en" alt="ahmedymdev" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ahmedymdev&" alt="ahmedymdev" /></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,kafka,cassandra,postgres,mongodb,fastapi,spring,react,flutter,unity,docker&perline=14&theme=dark">
+  <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,kafka,cassandra,postgres,mongodb,fastapi,spring,react,flutter,unity,docker&perline=14&theme=light" alt="Python, TensorFlow, PyTorch, scikit-learn, Kafka, Cassandra, PostgreSQL, MongoDB, FastAPI, Spring, React, Flutter, Unity, Docker">
+</picture>
